@@ -1,0 +1,531 @@
+:root {
+  --saffron: #d97706;
+  --saffron-light: #fef3c7;
+  --terracotta: #b91c1c;
+  --cardamom: #15803d;
+  --turmeric: #eab308;
+  --parchment: #fdfaf5;
+  --espresso: #291d16;
+  --warm-gray: #6b5e54;
+  --card-bg: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--parchment);
+  color: var(--espresso);
+  overflow-x: hidden;
+  margin: 0;
+}
+
+h1, h2, h3, h4, .brand-font {
+  font-family: 'Playfair Display', serif;
+}
+
+/* ==================== UNIQUE PAGE-BY-PAGE ATMOSPHERIC BACKGROUNDS ==================== */
+.app-shell {
+  min-height: 100vh;
+  transition: background 0.45s ease;
+  position: relative;
+}
+
+/* Home: Warm Saffron & Cinnamon Sunburst Parchment */
+.bg-page-home {
+  background-color: #fdf9f2;
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(217, 119, 6, 0.13) 0%, transparent 38%),
+    radial-gradient(circle at 92% 28%, rgba(185, 28, 28, 0.09) 0%, transparent 42%),
+    radial-gradient(circle at 18% 85%, rgba(234, 179, 8, 0.11) 0%, transparent 40%),
+    radial-gradient(rgba(180, 83, 9, 0.07) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* Masala Store: Golden Turmeric & Cardamom Market Grid */
+.bg-page-shop {
+  background-color: #fcfaf4;
+  background-image:
+    radial-gradient(circle at 88% 10%, rgba(234, 179, 8, 0.14) 0%, transparent 36%),
+    radial-gradient(circle at 6% 45%, rgba(21, 128, 61, 0.08) 0%, transparent 38%),
+    linear-gradient(to right, rgba(217, 119, 6, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(217, 119, 6, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+}
+
+/* About Us: Terracotta Heritage & Roasted Clove Silk */
+.bg-page-about {
+  background-color: #fbf6ef;
+  background-image:
+    radial-gradient(circle at 15% 18%, rgba(185, 28, 28, 0.10) 0%, transparent 42%),
+    radial-gradient(circle at 85% 75%, rgba(217, 119, 6, 0.12) 0%, transparent 45%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(120, 53, 15, 0.025) 0px,
+      rgba(120, 53, 15, 0.025) 2px,
+      transparent 2px,
+      transparent 16px
+    );
+}
+
+/* Wishlist: Rose Saffron & Kashmiri Crimson Velvet Glow */
+.bg-page-wishlist {
+  background-color: #fff8f6;
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(220, 38, 38, 0.10) 0%, transparent 40%),
+    radial-gradient(circle at 88% 22%, rgba(217, 119, 6, 0.11) 0%, transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(244, 63, 94, 0.07) 0%, transparent 45%),
+    radial-gradient(rgba(220, 38, 38, 0.06) 1.2px, transparent 1.2px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
+}
+
+/* Contact & Feedback: Cardamom Leaf & Warm Honey Mist */
+.bg-page-contact {
+  background-color: #f8fbf7;
+  background-image:
+    radial-gradient(circle at 10% 15%, rgba(21, 128, 61, 0.10) 0%, transparent 42%),
+    radial-gradient(circle at 90% 80%, rgba(217, 119, 6, 0.11) 0%, transparent 42%),
+    radial-gradient(rgba(21, 128, 61, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+}
+
+/* My Profile & Checkout: Royal Amber & Sandalwood Cream */
+.bg-page-profile {
+  background-color: #fcf8f1;
+  background-image:
+    radial-gradient(circle at 85% 15%, rgba(217, 119, 6, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 12% 82%, rgba(146, 64, 14, 0.09) 0%, transparent 42%),
+    linear-gradient(135deg, rgba(254, 243, 199, 0.45) 0%, rgba(253, 250, 245, 0.2) 100%);
+}
+
+/* Login / Register: Spiced Sunset Halo */
+.bg-page-login {
+  background-color: #faf4eb;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(185, 28, 28, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(217, 119, 6, 0.15) 0%, transparent 45%),
+    radial-gradient(rgba(146, 64, 14, 0.06) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 20px 20px;
+}
+
+/* Admin Command Center: Clean Slate & Warm Copper Studio */
+.bg-page-admin {
+  background-color: #f6f4f0;
+  background-image:
+    radial-gradient(circle at 92% 8%, rgba(185, 28, 28, 0.08) 0%, transparent 35%),
+    radial-gradient(circle at 8% 92%, rgba(217, 119, 6, 0.08) 0%, transparent 35%),
+    linear-gradient(to right, rgba(41, 29, 22, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(41, 29, 22, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+}
+
+/* ==================== NAVBAR ==================== */
+.navbar-spicenest {
+  background: rgba(253, 250, 245, 0.90);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(217, 119, 6, 0.20);
+  box-shadow: 0 4px 20px rgba(41, 29, 22, 0.04);
+  transition: all 0.3s ease;
+}
+
+.brand-logo {
+  font-weight: 800;
+  font-size: 1.55rem;
+  color: var(--terracotta) !important;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-link-custom {
+  font-weight: 600;
+  color: var(--espresso) !important;
+  position: relative;
+  padding: 0.5rem 0.78rem !important;
+  transition: color 0.25s ease;
+  cursor: pointer;
+}
+
+.nav-link-custom:hover,
+.nav-link-custom.active {
+  color: var(--terracotta) !important;
+}
+
+.nav-link-custom.active::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 0.78rem;
+  right: 0.78rem;
+  height: 2.5px;
+  background: var(--saffron);
+  border-radius: 2px;
+}
+
+/* ==================== ANIMATIONS ==================== */
+@keyframes floatSpice {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-16px) rotate(8deg); }
+}
+
+@keyframes floatSpiceReverse {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(14px) rotate(-10deg); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(217, 119, 6, 0.45); }
+  50% { box-shadow: 0 0 0 14px rgba(217, 119, 6, 0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popScale {
+  0% { transform: scale(0.75); opacity: 0; }
+  70% { transform: scale(1.05); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.32); }
+  70% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-pop {
+  animation: popScale 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero-banner {
+  position: relative;
+  background: linear-gradient(135deg, #2b1810 0%, #4a2113 55%, #7c2d12 100%);
+  color: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  padding: 4.2rem 2.5rem;
+  box-shadow: 0 24px 48px rgba(41, 29, 22, 0.18);
+}
+
+.spice-particle {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.24;
+  font-size: 2.6rem;
+  user-select: none;
+}
+
+.particle-1 { top: 12%; left: 6%; animation: floatSpice 5.5s ease-in-out infinite; }
+.particle-2 { top: 68%; left: 10%; animation: floatSpiceReverse 6.5s ease-in-out infinite; }
+.particle-3 { top: 18%; right: 8%; animation: floatSpiceReverse 7s ease-in-out infinite; }
+.particle-4 { bottom: 14%; right: 14%; animation: floatSpice 5s ease-in-out infinite; }
+
+.hero-img-frame {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 4px solid rgba(254, 243, 199, 0.25);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  animation: floatSpice 6s ease-in-out infinite;
+}
+
+.hero-img-frame img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+/* ==================== BUTTONS ==================== */
+.btn-spice {
+  background: linear-gradient(135deg, var(--saffron), var(--terracotta));
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  padding: 0.68rem 1.45rem;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-spice:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(185, 28, 28, 0.28);
+}
+
+.btn-pulse {
+  animation: pulseGlow 2.4s infinite;
+}
+
+/* ==================== MASALA PRODUCT CARDS ==================== */
+.masala-card {
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(217, 119, 6, 0.16);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 6px 18px rgba(41, 29, 22, 0.05);
+}
+
+.masala-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 36px rgba(41, 29, 22, 0.12);
+  border-color: rgba(217, 119, 6, 0.42);
+}
+
+.masala-img-wrap {
+  position: relative;
+  height: 215px;
+  overflow: hidden;
+  background: #f5ebe0;
+}
+
+.masala-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.masala-card:hover .masala-img-wrap img {
+  transform: scale(1.08);
+}
+
+.category-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(41, 29, 22, 0.85);
+  backdrop-filter: blur(4px);
+  color: #fef3c7;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.wishlist-card-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+  z-index: 3;
+}
+
+.wishlist-card-btn:hover {
+  transform: scale(1.12);
+  color: var(--terracotta);
+}
+
+.wishlist-card-btn.wishlisted {
+  color: #dc2626;
+  animation: heartBeat 0.4s ease;
+}
+
+.heat-badge {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--terracotta);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 20px;
+}
+
+.weight-pill {
+  border: 1.5px solid #e5ddd3;
+  background: #fff;
+  color: var(--espresso);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.weight-pill.active {
+  background: var(--saffron-light);
+  border-color: var(--saffron);
+  color: #92400e;
+}
+
+/* ==================== FEATURE & ABOUT CARDS ==================== */
+.feature-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  border-radius: 18px;
+  padding: 1.8rem;
+  border: 1px solid rgba(217, 119, 6, 0.16);
+  box-shadow: 0 6px 20px rgba(41, 29, 22, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 26px rgba(217, 119, 6, 0.12);
+}
+
+.feature-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: var(--saffron-light);
+  color: var(--terracotta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-banner {
+  background: linear-gradient(125deg, #3b1c11 0%, #6b2412 100%);
+  color: #fff;
+  border-radius: 24px;
+  padding: 3.5rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.step-badge {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--saffron), var(--terracotta));
+  color: #fff;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.85rem;
+}
+
+/* ==================== LOGIN & PROFILE CARDS ==================== */
+.login-card {
+  border-radius: 24px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 24px 50px rgba(41, 29, 22, 0.12);
+  border: 1px solid rgba(217, 119, 6, 0.18);
+}
+
+.login-visual {
+  background: linear-gradient(160deg, rgba(43, 24, 16, 0.85), rgba(185, 28, 28, 0.78)),
+    url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=80') center/cover;
+  color: #fff;
+  padding: 3rem 2.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.profile-avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--saffron), var(--terracotta));
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==================== MODAL & RATINGS ==================== */
+.custom-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(28, 19, 14, 0.65);
+  backdrop-filter: blur(5px);
+  z-index: 1060;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.custom-modal-box {
+  background: #fff;
+  border-radius: 22px;
+  max-width: 480px;
+  width: 100%;
+  padding: 2.2rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.success-checkmark {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: var(--cardamom);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.6rem;
+  margin: 0 auto 1.2rem;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  color: #d6ccc2;
+  cursor: pointer;
+  transition: transform 0.15s ease, color 0.15s ease;
+  padding: 0 4px;
+}
+
+.star-btn.filled,
+.star-btn:hover {
+  color: #f59e0b;
+  transform: scale(1.15);
+}
+
+/* ==================== FOOTER ==================== */
+.footer-spicenest {
+  background: #231610;
+  color: #e7dcd3;
+  margin-top: 5rem;
+}
+
+.footer-link {
+  color: #d6c7bc;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  cursor: pointer;
+}
+
+.footer-link:hover {
+  color: #fbbf24;
+}
