@@ -223,6 +223,7 @@ Use these details to open the admin panel:
 **B. Sravani**
 
 🔗 GitHub: https://github.com/Berasravani
+ ▲ Vercel: https://spice-nest-zj5s.vercel.app/
 
 ---
 
