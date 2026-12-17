@@ -229,6 +229,5 @@ Use these details to open the admin panel:
 <div align="center">
 
 ### 🌶️ Thank you for visiting SpiceNest!
-⭐ If you like this project, give it a star!
 
 </div>
